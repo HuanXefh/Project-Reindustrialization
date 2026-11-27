@@ -8,11 +8,11 @@
     # type: Wall
     category: power
     requirements: [
-        loveclab-item0bio-timber/40
-        loveclab-item0chem-brass/20
+        loveclab-item0bio-timber/60
+        loveclab-item0chem-brass/40
         loveclab-item0chem-steel/5
     ]
-    buildCostMultiplier: 2.5
+    buildCostMultiplier: 1.75
 
 
 /*
@@ -26,7 +26,7 @@
         parent: projreind-pow0tor-large-brass-cogwheel
         objectives: []
     }
-    researchCostMultiplier: 0.4
+    researchCostMultiplier: 0.3
 
 
 /*

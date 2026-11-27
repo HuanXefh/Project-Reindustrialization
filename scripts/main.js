@@ -168,6 +168,8 @@
         if(!Vars.headless && fetchSetting("misc-enable-window")) {
             const data = {};
             data["v102: Hot Furnace"] = [
+                "projreind-fac0heat-evaporation-pot",
+                "projreind-pow0tor-bronze-transmission-rod",
                 "projreind-pow0trans-copper-wire-pylon",
                 "projreind-pay0conv-payload-router",
                 "projreind-bliq0aux-sinkhole",

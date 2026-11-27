@@ -40,3 +40,11 @@ Mod features:
 **This single mod is only responsible for adding various blocks and the campaign maps.** If you're interested in the code, see the lib.
 
 See the credits in game!
+
+<br>
+
+## About cheats:
+
+Cheats like tech tree unlocker can break the mod. Do not enable them when playing ProjReind (**otherwise you have to clear your tech tree**).
+
+LovecLib provides cheats that can be only used in sandbox mode, which can be incompatible with other cheat mods.

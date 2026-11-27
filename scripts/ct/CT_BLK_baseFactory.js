@@ -11,7 +11,7 @@
     const BLK_B_eletricFurnaceRecipeFactory = require("lovec/temp/blk/BLK_electricFurnaceRecipeFactory");
     const BLK_B_durabilityRecipeFactory = require("lovec/temp/blk/BLK_durabilityRecipeFactory");
     const BLK_B_fluidRecipeFactory = require("lovec/temp/blk/BLK_fluidRecipeFactory");
-    const BLK_B_chemicalReactor = require("lovec/temp/blk/BLK_chemicalReactor");
+    const BLK_B_fluidFurnaceRecipeFactory = require("lovec/temp/blk/BLK_fluidFurnaceRecipeFactory");
     const BLK_B_infoFactory = require("lovec/temp/blk/BLK_infoFactory");
     const BLK_B_rainCollector = require("lovec/temp/blk/BLK_rainCollector");
     const BLK_B_multiBlockRecipeFactory = require("lovec/temp/blk/BLK_multiBlockRecipeFactory");
@@ -215,6 +215,19 @@
         BLK_B_recipeFactory, "fac0heat-primitive-heat-exchanger",
         BLK_B_recipeFactory[0].build({
             rcMdl: "fac0heat-primitive-heat-exchanger",
+            rcSourceMod: "projreind",
+        }),
+    );
+
+
+    const fac0heat_evaporationPot = extendBlock(
+        BLK_B_fluidFurnaceRecipeFactory, "fac0heat-evaporation-pot",
+        BLK_B_fluidFurnaceRecipeFactory[0].build({
+            fuelConsMtp: 1.5,
+            fuelLvlMtp: 0.35,
+            heatWarmupRate: 0.0002,
+            heatA: 0.5,
+            rcMdl: "fac0heat-evaporation-pot",
             rcSourceMod: "projreind",
         }),
     );

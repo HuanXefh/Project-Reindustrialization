@@ -105,6 +105,8 @@ const db = {
 
             "projreind-fac0reac-primitive-electrolyzer", "electrolyzer",
 
+            "projreind-fac0heat-evaporation-pot", "evaporator",
+
             "projreind-fac0proc-primitive-forge", "forge",
 
             "projreind-fac0furn-bricked-blast-furnace", "furnace-reactor",
@@ -183,6 +185,8 @@ const db = {
                 "projreind-pow0heat-copper-heat-conductor-plate",
 
                 "projreind-fac0furn-combustion-chamber",
+
+                "projreind-fac0heat-evaporation-pot",
 
                 "projreind-fac0mix-mechanical-mixing-cauldron",
 

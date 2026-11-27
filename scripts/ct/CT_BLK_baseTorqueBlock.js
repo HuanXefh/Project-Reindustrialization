@@ -33,3 +33,11 @@
     const pow0tor_largeBrassCogwheel = extendBlock(
         BLK_B_cogwheel, "pow0tor-large-brass-cogwheel",
     );
+
+
+    const pow0tor_bronzeTransmissionRod = extendBlock(
+        BLK_B_transmissionRod, "pow0tor-bronze-transmission-rod",
+        BLK_B_transmissionRod[0].build({
+            maxRodAmt: 7,
+        }),
+    );
