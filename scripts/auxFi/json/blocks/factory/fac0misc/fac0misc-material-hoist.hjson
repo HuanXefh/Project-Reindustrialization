@@ -1,0 +1,121 @@
+/*
+  ================================================================================
+  Section: Meta
+  ================================================================================
+*/
+
+
+    # type: GenericCrafter
+    category: crafting
+    requirements: [
+        loveclab-item0bio-timber/50
+        loveclab-item0chem-tin-bronze/30
+        loveclab-item0chem-cast-iron/30
+        loveclab-item0bio-sisal-fiber/50
+    ]
+    buildCostMultiplier: 2.0
+
+
+/*
+  ================================================================================
+  Section: Tech Tree
+  ================================================================================
+*/
+
+
+    research: {
+        parent: projreind-dbct0tech-utility-crafting
+        objectives: []
+    }
+    researchCostMultiplier: 0.25
+
+
+/*
+  ================================================================================
+  Section: Properties
+  ================================================================================
+*/
+
+
+    scaledHealth: 50.0
+    armor: 6.0
+    size: 1
+    hasItems: true
+    itemCapacity: 20
+    hasLiquids: false
+    liquidCapacity: 5.0
+    hasPower: true
+
+
+/*
+  ================================================================================
+  Section: Env
+  ================================================================================
+*/
+
+
+    envRequired: terrestrial
+    envDisabled: [
+        space
+        scorching
+    ]
+
+
+/*
+  ================================================================================
+  Section: Visual
+  ================================================================================
+*/
+
+
+    squareSprite: false
+    drawer: {
+        type: DrawMulti
+        drawers: [
+
+
+            {
+                type: DrawRegion
+            }
+
+
+            {
+                type: DrawSideRegion
+            }
+
+
+            {
+                type: DrawFrames
+                frames: 10
+                interval: 7.5
+                sine: false
+            }
+
+
+        ]
+    }
+    ambientSound: se-amb-hum
+    ambientSoundVolume: 0.15
+
+
+/*
+  ================================================================================
+  Section: Specific
+  ================================================================================
+*/
+
+
+    ignoreLiquidFullness: false
+
+
+/*
+  ================================================================================
+  Section: I/O
+  ================================================================================
+*/
+
+
+    craftTime: 120.0
+    consumes: {
+        power: 0.33333333
+    }

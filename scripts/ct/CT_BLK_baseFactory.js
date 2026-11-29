@@ -12,6 +12,7 @@
     const BLK_B_durabilityRecipeFactory = require("lovec/temp/blk/BLK_durabilityRecipeFactory");
     const BLK_B_fluidRecipeFactory = require("lovec/temp/blk/BLK_fluidRecipeFactory");
     const BLK_B_fluidFurnaceRecipeFactory = require("lovec/temp/blk/BLK_fluidFurnaceRecipeFactory");
+    const BLK_B_materialHoist = require("lovec/temp/blk/BLK_materialHoist");
     const BLK_B_infoFactory = require("lovec/temp/blk/BLK_infoFactory");
     const BLK_B_rainCollector = require("lovec/temp/blk/BLK_rainCollector");
     const BLK_B_multiBlockRecipeFactory = require("lovec/temp/blk/BLK_multiBlockRecipeFactory");
@@ -160,7 +161,6 @@
             heatWarmupRate: 0.0002,
             rcMdl: "fac0furn-primitive-coke-oven",
             rcSourceMod: "projreind",
-            useAutoSelection: true,
             craftEff: GLB_eff.smogFurnace,
             updateEff: GLB_eff.crackFurnace,
             updateEffP: 0.01,
@@ -177,7 +177,7 @@
             heatWarmupRate: 0.0004,
             rcMdl: "fac0furn-coke-oven-battery",
             rcSourceMod: "projreind",
-            useAutoSelection: true,
+            isTallItemBuilding: true,
             craftEff: GLB_eff.smogFurnaceLarge,
             updateEff: GLB_eff.crackFurnaceLarge,
             updateEffP: 0.02,
@@ -514,6 +514,15 @@
 
 
     /* <------------------------------ fac0misc ------------------------------> */
+
+
+    const fac0misc_materialHoist = extendBlock(
+        BLK_B_materialHoist, "fac0misc-material-hoist",
+        BLK_B_materialHoist[0].build({
+            isLiqHoist: false,
+            itemLifterTime: 15.0,
+        }),
+    );
 
 
     const fac0misc_laboratory = extendBlock(

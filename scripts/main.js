@@ -6,8 +6,8 @@
 
 
     if(!checkVersion("projreind", [
-        "lovec", "101.5.26112301",
-        "loveclab", "101.5.26112301",
+        "lovec", "101.5.26112901",
+        "loveclab", "101.5.26112901",
         "fcell", "105",
     ])) {
         let mod1 = fetchMod("lovec");
@@ -168,6 +168,7 @@
         if(!Vars.headless && fetchSetting("misc-enable-window")) {
             const data = {};
             data["v102: Hot Furnace"] = [
+                "projreind-fac0misc-material-hoist",
                 "projreind-fac0heat-evaporation-pot",
                 "projreind-pow0tor-bronze-transmission-rod",
                 "projreind-pow0trans-copper-wire-pylon",
