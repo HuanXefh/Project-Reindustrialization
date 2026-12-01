@@ -45,7 +45,7 @@
     hasItems: true
     itemCapacity: 30
     hasLiquids: true
-    liquidCapacity: 20.0
+    liquidCapacity: 25.0
     hasPower: false
 
 
@@ -93,10 +93,12 @@
 
             {
                 type: LCDrawRipple
-                radius: 4.5
-                size: 2.5
-                scl: 40.0
-                recur: 3.0
+                amount: 54
+                radius: 6.0
+                size: 1.0
+                scl: 10.0
+                recur: 8.0
+                filled: true
             }
 
 

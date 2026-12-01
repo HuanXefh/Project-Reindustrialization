@@ -167,6 +167,7 @@
         // Welcome dialog
         if(!Vars.headless && fetchSetting("misc-enable-window")) {
             const data = {};
+            //data["v103: Coal Black"] = [];
             data["v102: Hot Furnace"] = [
                 "projreind-fac0misc-material-hoist",
                 "projreind-fac0heat-evaporation-pot",

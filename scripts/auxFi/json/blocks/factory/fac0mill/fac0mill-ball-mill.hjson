@@ -42,8 +42,8 @@
     size: 3
     hasItems: true
     itemCapacity: 60
-    hasLiquids: false
-    liquidCapacity: 5.0
+    hasLiquids: true
+    liquidCapacity: 30.0
     hasPower: true
 
 

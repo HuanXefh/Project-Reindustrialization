@@ -14,7 +14,7 @@ const rc = {
 
 
 runRecipeGeneration(rc, "lovec", "heater", {
-    amt: 10,
+    amt: 20,
     time: 10.0 * 60.0,
     mode: "concentration",
 });

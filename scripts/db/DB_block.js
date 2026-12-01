@@ -138,6 +138,8 @@ const db = {
             "projreind-fac0mill-jaw-crusher", "rock-crusher",
             "projreind-fac0mill-hammer-crusher", "rock-crusher",
 
+            "projreind-fac0mix-sedimentation-tank", "sedimentation-tank",
+
             "projreind-fac0furn-bloomery", "sintering-furnace",
             "projreind-fac0furn-primitive-sintering-furnace", "sintering-furnace",
 
@@ -261,6 +263,8 @@ const db = {
             cement: [
 
                 "projreind-bliq0stor-concrete-reservoir",
+
+                "projreind-fac0mix-sedimentation-tank",
 
             ],
 

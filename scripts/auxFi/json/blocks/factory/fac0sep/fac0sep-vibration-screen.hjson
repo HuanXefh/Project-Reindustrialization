@@ -41,7 +41,7 @@
     hasItems: true
     itemCapacity: 10
     hasLiquids: true
-    liquidCapacity: 5.0
+    liquidCapacity: 10.0
     hasPower: true
 
 

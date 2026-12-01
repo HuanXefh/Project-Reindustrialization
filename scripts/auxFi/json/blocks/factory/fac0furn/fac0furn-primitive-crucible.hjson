@@ -39,9 +39,9 @@
     armor: 0.0
     size: 2
     hasItems: true
-    itemCapacity: 200
-    hasLiquids: false
-    liquidCapacity: 5.0
+    itemCapacity: 250
+    hasLiquids: true
+    liquidCapacity: 30.0
     hasPower: false
 
 

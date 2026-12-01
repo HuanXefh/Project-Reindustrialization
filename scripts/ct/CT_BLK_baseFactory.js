@@ -25,6 +25,18 @@
 */
 
 
+    /* <------------------------------ most basic factories ------------------------------> */
+
+
+    const fac0misc_materialHoist = extendBlock(
+        BLK_B_materialHoist, "fac0misc-material-hoist",
+        BLK_B_materialHoist[0].build({
+            isLiqHoist: false,
+            itemLifterTime: 15.0,
+        }),
+    );
+
+
     /* <------------------------------ fac0air ------------------------------> */
 
 
@@ -340,6 +352,15 @@
     );
 
 
+    const fac0mix_sedimentationTank = extendBlock(
+        BLK_B_fluidRecipeFactory, "fac0mix-sedimentation-tank",
+        BLK_B_fluidRecipeFactory[0].build({
+            rcMdl: "fac0mix-sedimentation-tank",
+            rcSourceMod: "projreind",
+        }),
+    );
+
+
     /* <------------------------------ fac0proc ------------------------------> */
 
 
@@ -514,15 +535,6 @@
 
 
     /* <------------------------------ fac0misc ------------------------------> */
-
-
-    const fac0misc_materialHoist = extendBlock(
-        BLK_B_materialHoist, "fac0misc-material-hoist",
-        BLK_B_materialHoist[0].build({
-            isLiqHoist: false,
-            itemLifterTime: 15.0,
-        }),
-    );
 
 
     const fac0misc_laboratory = extendBlock(
