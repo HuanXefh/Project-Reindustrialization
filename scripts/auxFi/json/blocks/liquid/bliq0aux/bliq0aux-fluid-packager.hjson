@@ -78,6 +78,8 @@
 
             {
                 type: LCDrawMixedLiquid
+                useLiquidTile: true
+                padding: 5.0
             }
 
 
