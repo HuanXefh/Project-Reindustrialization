@@ -49,7 +49,7 @@ const rc = {
                 "loveclab-item0misc-generic-tech-point-t1",
                 1, 1.0,
                 "loveclab-item0chem-cast-iron",
-                0, 1.0,
+                30, 1.0,
             ],
 
             bo: [

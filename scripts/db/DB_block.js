@@ -91,6 +91,8 @@ const db = {
 
             "projreind-fac0proc-primitive-caster", "caster",
 
+            "projreind-fac0sep-centrifugal-separator", "centrifuge",
+
             "projreind-fac0furn-primitive-coke-oven", "coke-oven",
             "projreind-fac0furn-coke-oven-battery", "coke-oven",
 
@@ -241,7 +243,11 @@ const db = {
             ],
 
 
-            brineProof: [],
+            brineProof: [
+
+                "projreind-fac0sep-centrifugal-separator",
+
+            ],
 
 
             acidProof: [],

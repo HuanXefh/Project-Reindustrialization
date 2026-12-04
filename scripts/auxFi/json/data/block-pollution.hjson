@@ -51,6 +51,10 @@ projreind-fac0mill-hammer-crusher: 4.0
 projreind-fac0mill-mechanical-mill: 4.5
 projreind-fac0mill-ball-mill: 3.0
 
+/* <------------------------------ fac0mix ------------------------------> */
+
+projreind-fac0mix-sedimentation-tank: 8.0
+
 /* <------------------------------ fac0sep ------------------------------> */
 
 projreind-fac0sep-ore-washer: 5.0

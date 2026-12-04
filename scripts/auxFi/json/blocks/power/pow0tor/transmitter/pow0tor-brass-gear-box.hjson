@@ -10,7 +10,7 @@
     requirements: [
         loveclab-item0bio-timber/60
         loveclab-item0chem-brass/40
-        loveclab-item0chem-steel/5
+        loveclab-item0chem-steel/20
     ]
     buildCostMultiplier: 1.75
 

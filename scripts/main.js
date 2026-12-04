@@ -6,8 +6,8 @@
 
 
     if(!checkVersion("projreind", [
-        "lovec", "101.5.26112901",
-        "loveclab", "101.5.26112901",
+        "lovec", "101.5.26120401",
+        "loveclab", "101.5.26120401",
         "fcell", "105",
     ])) {
         let mod1 = fetchMod("lovec");

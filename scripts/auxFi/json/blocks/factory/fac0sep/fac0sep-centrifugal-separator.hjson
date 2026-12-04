@@ -1,0 +1,143 @@
+/*
+  ================================================================================
+  Section: Meta
+  ================================================================================
+*/
+
+
+    # type: GenericCrafter
+    category: crafting
+    requirements: [
+        loveclab-item0chem-lead/90
+        loveclab-item0chem-graphite/75
+        loveclab-item0buil-glass/40
+        loveclab-item0chem-cupronickel/40
+        loveclab-item0chem-tin-bronze/100
+        loveclab-item0chem-cast-iron/75
+        loveclab-item0chem-brine-proof-steel/40
+        loveclab-item0int0conc-magnetite/120
+    ]
+    buildCostMultiplier: 0.65
+
+
+/*
+  ================================================================================
+  Section: Tech Tree
+  ================================================================================
+*/
+
+
+    research: {
+        parent: projreind-fac0mix-sedimentation-tank
+        objectives: []
+    }
+    researchCostMultiplier: 0.2
+
+
+/*
+  ================================================================================
+  Section: Properties
+  ================================================================================
+*/
+
+
+    scaledHealth: 60.0
+    armor: 12.0
+    size: 3
+    hasItems: true
+    itemCapacity: 40
+    hasLiquids: true
+    liquidCapacity: 25.0
+    hasPower: true
+
+
+/*
+  ================================================================================
+  Section: Env
+  ================================================================================
+*/
+
+
+    envRequired: terrestrial
+    envDisabled: [
+        space
+        underwater
+        scorching
+    ]
+
+
+/*
+  ================================================================================
+  Section: Visual
+  ================================================================================
+*/
+
+
+    squareSprite: false
+    drawer: {
+        type: DrawMulti
+        drawers: [
+
+
+            {
+                type: DrawRegion
+                suffix: "-bottom"
+            }
+
+
+            {
+                type: LCDrawMixedLiquid
+                useLiquidTile: true
+                padding: 2.0
+            }
+
+
+            {
+                type: LCDrawPlasma
+            }
+
+
+            {
+                type: DrawRegion
+                suffix: "-shade"
+            }
+
+
+            {
+                type: DrawDefault
+            }
+
+
+            {
+                type: DrawRegion
+                suffix: "-gloss"
+            }
+
+
+        ]
+    }
+    ambientSound: se-amb-hum-centrifugal
+    ambientSoundVolume: 0.3
+
+
+/*
+  ================================================================================
+  Section: Specific
+  ================================================================================
+*/
+
+
+    ignoreLiquidFullness: false
+
+
+/*
+  ================================================================================
+  Section: I/O
+  ================================================================================
+*/
+
+
+    craftTime: 300.0
+    consumes: {
+        power: 1.16666667
+    }

@@ -534,6 +534,16 @@
     );
 
 
+    const fac0sep_centrifugalSeparator = extendBlock(
+        BLK_B_fluidRecipeFactory, "fac0sep-centrifugal-separator",
+        BLK_B_fluidRecipeFactory[0].build({
+            rcMdl: "fac0sep-centrifugal-separator",
+            rcSourceMod: "projreind",
+            useAutoSelection: true,
+        }),
+    );
+
+
     /* <------------------------------ fac0misc ------------------------------> */
 
 
