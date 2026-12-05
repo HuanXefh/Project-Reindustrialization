@@ -32,6 +32,7 @@
         BLK_B_materialHoist, "fac0misc-material-hoist",
         BLK_B_materialHoist[0].build({
             isLiqHoist: false,
+            heightTier: 0,
             itemLifterTime: 15.0,
         }),
     );
@@ -190,6 +191,7 @@
             rcMdl: "fac0furn-coke-oven-battery",
             rcSourceMod: "projreind",
             isTallItemBuilding: true,
+            heightTier: 0,
             craftEff: GLB_eff.smogFurnaceLarge,
             updateEff: GLB_eff.crackFurnaceLarge,
             updateEffP: 0.02,
