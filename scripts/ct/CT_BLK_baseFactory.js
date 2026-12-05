@@ -354,6 +354,17 @@
     );
 
 
+    const fac0mix_tankMixer = extendBlock(
+        BLK_B_fluidRecipeFactory, "fac0mix-tank-mixer",
+        BLK_B_fluidRecipeFactory[0].build({
+            rcMdl: "fac0mix-tank-mixer",
+            rcSourceMod: "projreind",
+            isTallItemBuilding: true,
+            heightTier: 0,
+        }),
+    );
+
+
     const fac0mix_sedimentationTank = extendBlock(
         BLK_B_fluidRecipeFactory, "fac0mix-sedimentation-tank",
         BLK_B_fluidRecipeFactory[0].build({

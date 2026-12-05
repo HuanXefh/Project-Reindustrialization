@@ -1,0 +1,138 @@
+/*
+  ================================================================================
+  Section: Meta
+  ================================================================================
+*/
+
+
+    # type: GenericCrafter
+    category: crafting
+    requirements: [
+        loveclab-item0chem-copper/120
+        loveclab-item0chem-graphite/90
+        loveclab-item0buil-glass/100
+        loveclab-item0chem-tin-bronze/100
+        loveclab-item0chem-cast-iron/80
+        loveclab-item0chem-stainless-steel/80
+        loveclab-item0chem-brine-proof-steel/60
+    ]
+    buildCostMultiplier: 0.65
+
+
+/*
+  ================================================================================
+  Section: Tech Tree
+  ================================================================================
+*/
+
+
+    research: {
+        parent: projreind-fac0mix-mechanical-mixing-cauldron
+        objectives: []
+    }
+    researchCostMultiplier: 0.15
+
+
+/*
+  ================================================================================
+  Section: Properties
+  ================================================================================
+*/
+
+
+    scaledHealth: 80.0
+    armor: 24.0
+    size: 3
+    hasItems: true
+    itemCapacity: 80
+    hasLiquids: true
+    liquidCapacity: 40.0
+    hasPower: true
+
+
+/*
+  ================================================================================
+  Section: Env
+  ================================================================================
+*/
+
+
+    envRequired: terrestrial
+    envDisabled: [
+        space
+        underwater
+        scorching
+    ]
+
+
+/*
+  ================================================================================
+  Section: Visual
+  ================================================================================
+*/
+
+
+    squareSprite: false
+    drawer: {
+        type: DrawMulti
+        drawers: [
+
+
+            {
+                type: DrawRegion
+                suffix: "-bottom"
+            }
+
+
+            {
+                type: LCDrawMixedLiquid
+                useLiquidTile: true
+                padding: 4.0
+            }
+
+
+            {
+                type: LCDrawRipple
+                radius: 5.0
+                size: 2.0
+                hasNoLiqCheck: true
+            }
+
+
+            {
+                type: DrawDefault
+            }
+
+
+            {
+                type: LCDrawOnRegion
+            }
+
+
+        ]
+    }
+    ambientSound: se-amb-hum
+    ambientSoundVolume: 0.3
+
+
+/*
+  ================================================================================
+  Section: Specific
+  ================================================================================
+*/
+
+
+    ignoreLiquidFullness: false
+
+
+/*
+  ================================================================================
+  Section: I/O
+  ================================================================================
+*/
+
+
+    craftTime: 600.0
+    consumes: {
+        power: 1.83333333
+    }

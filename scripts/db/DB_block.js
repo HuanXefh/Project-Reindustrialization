@@ -121,6 +121,7 @@ const db = {
             "projreind-fac0heat-primitive-heat-exchanger", "heat-exchanger",
 
             "projreind-fac0mix-mechanical-mixing-cauldron", "liquid-mixer",
+            "projreind-fac0mix-tank-mixer", "liquid-mixer",
 
             "projreind-fac0mix-v-mixer", "mixer",
 
@@ -244,6 +245,8 @@ const db = {
 
 
             brineProof: [
+
+                "projreind-fac0mix-tank-mixer",
 
                 "projreind-fac0sep-centrifugal-separator",
 
