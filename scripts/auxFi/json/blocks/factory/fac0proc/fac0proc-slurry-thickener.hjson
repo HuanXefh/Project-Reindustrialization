@@ -1,0 +1,154 @@
+/*
+  ================================================================================
+  Section: Meta
+  ================================================================================
+*/
+
+
+    # type: GenericCrafter
+    category: crafting
+    requirements: [
+        loveclab-item0chem-graphite/160
+        loveclab-item0chem-tin-bronze/300
+        loveclab-item0chem-cast-iron/200
+        loveclab-item0chem-steel/160
+        loveclab-item0buil-cement/300
+        loveclab-item0buil-coarse-aggregate/450
+        loveclab-item0buil-fine-aggregate/400
+    ]
+    buildCostMultiplier: 0.25
+
+
+/*
+  ================================================================================
+  Section: Tech Tree
+  ================================================================================
+*/
+
+
+    research: {
+        parent: projreind-fac0mix-sedimentation-tank
+        objectives: []
+    }
+    researchCostMultiplier: 0.075
+
+
+/*
+  ================================================================================
+  Section: Properties
+  ================================================================================
+*/
+
+
+    scaledHealth: 80.0
+    armor: 24.0
+    size: 4
+    hasItems: true
+    itemCapacity: 80
+    hasLiquids: true
+    liquidCapacity: 120.0
+    hasPower: true
+
+
+/*
+  ================================================================================
+  Section: Env
+  ================================================================================
+*/
+
+
+    envRequired: terrestrial
+    envDisabled: [
+        space
+        underwater
+        scorching
+    ]
+
+
+/*
+  ================================================================================
+  Section: Visual
+  ================================================================================
+*/
+
+
+    squareSprite: false
+    drawer: {
+        type: DrawMulti
+        drawers: [
+
+
+            {
+                type: DrawRegion
+                suffix: "-bottom"
+            }
+
+
+            {
+                type: LCDrawMixedLiquid
+                useLiquidTile: true
+                padding: 2.5
+            }
+
+
+            {
+                type: LCDrawRipple
+                amount: 12
+                radius: 8.0
+                size: 7.0
+                scl: 80.0
+                recur: 5.0
+            }
+
+
+            {
+                type: DrawRegion
+                suffix: "-rotator"
+                spinSprite: true
+                rotateSpeed: 0.5
+            }
+
+
+            {
+                type: DrawRegion
+                suffix: "-shade"
+            }
+
+
+            {
+                type: DrawDefault
+            }
+
+
+            {
+                type: LCDrawOnRegion
+            }
+
+
+        ]
+    }
+    ambientSound: se-amb-hum
+    ambientSoundVolume: 0.4
+
+
+/*
+  ================================================================================
+  Section: Specific
+  ================================================================================
+*/
+
+
+    ignoreLiquidFullness: false
+
+
+/*
+  ================================================================================
+  Section: I/O
+  ================================================================================
+*/
+
+
+    craftTime: 300.0
+    consumes: {
+        power: 1.33333333
+    }

@@ -120,15 +120,14 @@
 
 
             {
-                type: DrawFade
-                suffix: "-fade"
+                type: LCDrawOnRegion
             }
 
 
         ]
     }
     ambientSound: se-amb-hum
-    ambientSoundVolume: 0.2
+    ambientSoundVolume: 0.3
 
 
 /*

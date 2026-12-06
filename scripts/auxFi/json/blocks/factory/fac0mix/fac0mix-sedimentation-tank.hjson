@@ -129,6 +129,11 @@
 
 
             {
+                type: LCDrawOnRegion
+            }
+
+
+            {
                 type: DrawRegion
                 suffix: "-pipe"
             }

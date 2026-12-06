@@ -124,6 +124,7 @@ const db = {
             "projreind-fac0mix-tank-mixer", "liquid-mixer",
 
             "projreind-fac0mix-v-mixer", "mixer",
+            "projreind-fac0mix-conical-mixer", "mixer",
 
             "projreind-bliq0pump-piston-pressure-pump", "pressure-pump",
             "projreind-bliq0pump-piston-vacuum-pump", "pressure-pump",
@@ -135,6 +136,7 @@ const db = {
             "projreind-fac0sep-ore-washer", "purifier",
             "projreind-fac0sep-hydrocyclone", "purifier",
             "projreind-fac0sep-dry-magnetic-separator", "purifier",
+            "projreind-fac0proc-slurry-thickener", "purifier",
 
             "projreind-fac0furn-primitive-sintering-furnace", "roasting-furnace",
 
@@ -274,6 +276,8 @@ const db = {
                 "projreind-bliq0stor-concrete-reservoir",
 
                 "projreind-fac0mix-sedimentation-tank",
+
+                "projreind-fac0proc-slurry-thickener",
 
             ],
 

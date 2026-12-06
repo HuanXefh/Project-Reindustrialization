@@ -345,6 +345,18 @@
     );
 
 
+    const fac0mix_conicalMixer = extendBlock(
+        BLK_B_durabilityRecipeFactory, "fac0mix-conical-mixer",
+        BLK_B_durabilityRecipeFactory[0].build({
+            durabCap: 14.0 * 60.0 * 60.0,
+            rcMdl: "fac0mix-conical-mixer",
+            rcSourceMod: "projreind",
+            isTallItemBuilding: true,
+            heightTier: 0,
+        }),
+    );
+
+
     const fac0mix_mechanicalMixingCauldron = extendBlock(
         BLK_B_fluidRecipeFactory, "fac0mix-mechanical-mixing-cauldron",
         BLK_B_fluidRecipeFactory[0].build({
@@ -480,6 +492,16 @@
             rcMdl: "fac0proc-primitive-forge",
             rcSourceMod: "projreind",
             payAmtCap: 4,
+        }),
+    );
+
+
+    const fac0proc_slurryThickener = extendBlock(
+        BLK_B_fluidRecipeFactory, "fac0proc-slurry-thickener",
+        BLK_B_fluidRecipeFactory[0].build({
+            rcMdl: "fac0proc-slurry-thickener",
+            rcSourceMod: "projreind",
+            useAutoSelection: true,
         }),
     );
 
