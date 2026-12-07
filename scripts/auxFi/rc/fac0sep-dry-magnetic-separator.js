@@ -7,7 +7,7 @@ const rc = {
     base: {
         baseCi: [
             "loveclab-gas0misc-air",
-            0.2,
+            0.1,
         ],
         baseAux: [
             "loveclab-aux0aux-dust-recycling",
