@@ -106,7 +106,7 @@
 
             {
                 type: LCDrawMultiBlockPistons
-                suffix: "-piston"
+                suffix: "-piston-a"
                 isSymmetric: true
                 sides: 1
                 sinMag: 5.0
@@ -121,7 +121,7 @@
 
             {
                 type: LCDrawMultiBlockPistons
-                suffix: "-piston1"
+                suffix: "-piston-b"
                 isSymmetric: true
                 sides: 1
                 sinMag: 5.0

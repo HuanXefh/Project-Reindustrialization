@@ -579,6 +579,16 @@
     );
 
 
+    const fac0sep_filterPress = extendBlock(
+        BLK_B_multiBlockRecipeFactory, "fac0sep-filter-press",
+        BLK_B_multiBlockRecipeFactory[0].build({
+            rcMdl: "fac0sep-filter-press",
+            rcSourceMod: "projreind",
+            useAutoSelection: true,
+        }),
+    );
+
+
     /* <------------------------------ fac0misc ------------------------------> */
 
 

@@ -20,7 +20,7 @@
     armor: 12.0
     size: 5
     hasItems: true
-    itemCapacity: 750
+    itemCapacity: 400
     hasLiquids: true
     liquidCapacity: 30.0
     hasPower: true
@@ -99,6 +99,11 @@
 
             {
                 type: DrawDefault
+            }
+
+
+            {
+                type: LCDrawOnRegion
             }
 
 
@@ -246,7 +251,7 @@
 */
 
 
-    craftTime: 3600.0
+    craftTime: 1800.0
     consumes: {
         power: 2.33333333
     }

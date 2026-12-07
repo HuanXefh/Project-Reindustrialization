@@ -109,6 +109,8 @@ const db = {
 
             "projreind-fac0heat-evaporation-pot", "evaporator",
 
+            "projreind-fac0sep-filter-press", "filter",
+
             "projreind-fac0proc-primitive-forge", "forge",
 
             "projreind-fac0furn-bricked-blast-furnace", "furnace-reactor",

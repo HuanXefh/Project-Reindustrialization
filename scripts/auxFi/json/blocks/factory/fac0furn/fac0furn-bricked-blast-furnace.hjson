@@ -20,7 +20,7 @@
     armor: 12.0
     size: 4
     hasItems: true
-    itemCapacity: 1500
+    itemCapacity: 750
     hasLiquids: true
     liquidCapacity: 30.0
     hasPower: true
@@ -139,7 +139,7 @@
 */
 
 
-    craftTime: 3600.0
+    craftTime: 1800.0
     consumes: {
         power: 1.25
     }

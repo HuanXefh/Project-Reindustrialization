@@ -1,0 +1,135 @@
+/*
+  ================================================================================
+  Section: Meta
+  ================================================================================
+*/
+
+
+    # type: MultiBlockCrafter
+    category: crafting
+    requirements: [
+        loveclab-item0chem-copper/180
+        loveclab-item0chem-graphite/240
+        loveclab-item0chem-tin-bronze/240
+        loveclab-item0chem-cast-iron/360
+        loveclab-item0chem-steel/150
+    ]
+    buildCostMultiplier: 0.4
+
+
+/*
+  ================================================================================
+  Section: Tech Tree
+  ================================================================================
+*/
+
+
+    research: {
+        parent: projreind-fac0proc-slurry-thickener
+        objectives: []
+    }
+    researchCostMultiplier: 0.125
+
+
+/*
+  ================================================================================
+  Section: Properties
+  ================================================================================
+*/
+
+
+    scaledHealth: 70.0
+    armor: 18.0
+    size: 2
+    hasItems: true
+    itemCapacity: 60
+    hasLiquids: true
+    liquidCapacity: 40.0
+    hasPower: true
+    linkValues: [-2, 0, 2, 2, 0, 2, -3, 0, 1, -3, 1, 1, 4, 0, 1, 4, 1, 1]
+
+
+/*
+  ================================================================================
+  Section: Env
+  ================================================================================
+*/
+
+
+    envDisabled: [
+        underwater
+        scorching
+    ]
+
+
+/*
+  ================================================================================
+  Section: Visual
+  ================================================================================
+*/
+
+
+    squareSprite: false
+    drawer: {
+        type: DrawMulti
+        drawers: [
+
+
+            {
+                type: LCDrawMultiBlockSymmetricRegion
+                suffix: "-bottom"
+            }
+
+
+            {
+                type: LCDrawMultiBlockPistons
+                suffix: "-piston"
+                isSymmetric: true
+                sides: 1
+                sinMag: 0.4
+                sinScl: 0.5
+                sinOffset: 0.0
+                sideOffset: 0.0
+                lenOffset: -1.0
+                horiOffset: 0.0
+                angleOffset: 0.0
+            }
+
+
+            {
+                type: LCDrawMultiBlockSymmetricRegion
+            }
+
+
+            {
+                type: LCDrawMultiBlockSymmetricOnRegion
+            }
+
+
+        ]
+    }
+    ambientSound: se-amb-hum
+    ambientSoundVolume: 0.6
+
+
+/*
+  ================================================================================
+  Section: Specific
+  ================================================================================
+*/
+
+
+    ignoreLiquidFullness: false
+
+
+/*
+  ================================================================================
+  Section: I/O
+  ================================================================================
+*/
+
+
+    craftTime: 300.0
+    consumes: {
+        power: 1.83333333
+    }
