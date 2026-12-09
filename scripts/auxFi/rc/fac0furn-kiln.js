@@ -101,7 +101,7 @@ const rc = {
             bi: [
                 "GROUP: silica",
                 20, 1.0,
-                "GROUP: sodium carbonate",
+                "GROUP: soda",
                 20, 0.5,
                 "loveclab-item0int0chunks-limestone",
                 20, 1.0,
