@@ -39,5 +39,6 @@
         BLK_B_transmissionRod, "pow0tor-bronze-transmission-rod",
         BLK_B_transmissionRod[0].build({
             maxRodAmt: 7,
+            rpmDropRate: 0.001,
         }),
     );
