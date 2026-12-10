@@ -8,6 +8,7 @@
     const BLK_B_lootHopper = require("lovec/temp/blk/BLK_lootHopper");
     const BLK_B_lootPullerHopper = require("lovec/temp/blk/BLK_lootPullerHopper");
     const BLK_B_lootFilter = require("lovec/temp/blk/BLK_lootFilter");
+    const BLK_B_lootFan = require("lovec/temp/blk/BLK_lootFan");
 
 
 /*
@@ -34,7 +35,7 @@
         BLK_B_lootPullerHopper[0].build({
             pullRad: 13 * 8.0,
             lootCallCooldown: 3.0 * 60.0,
-            lootCallAmt: 18,
+            lootCallAmt: 27,
         }),
     );
 
@@ -44,5 +45,14 @@
         BLK_B_lootFilter[0].build({
             lootCallCooldown: 5.0 * 60.0,
             lootCallAmt: 30,
+        }),
+    );
+
+
+    const dis0loot_itemFan = extendBlock(
+        BLK_B_lootFan, "dis0loot-item-fan",
+        BLK_B_lootFan[0].build({
+            blowR: 5,
+            blowPow: 8.0,
         }),
     );

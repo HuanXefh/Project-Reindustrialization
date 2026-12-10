@@ -1,0 +1,111 @@
+/*
+  ================================================================================
+  Section: Meta
+  ================================================================================
+*/
+
+
+    # type: GenericCrafter
+    category: distribution
+    requirements: [
+        loveclab-item0bio-timber/80
+        loveclab-item0chem-graphite/40
+        loveclab-item0chem-brass/40
+        loveclab-item0chem-tin-bronze/50
+        loveclab-item0chem-steel/25
+        loveclab-item0int0conc-magnetite/60
+    ]
+    buildCostMultiplier: 1.5
+
+
+/*
+  ================================================================================
+  Section: Tech Tree
+  ================================================================================
+*/
+
+
+    research: {
+        parent: projreind-dis0loot-item-collector
+        objectives: []
+    }
+    researchCostMultiplier: 0.25
+
+
+/*
+  ================================================================================
+  Section: Properties
+  ================================================================================
+*/
+
+
+    scaledHealth: 60.0
+    armor: 6.0
+    size: 2
+    hasItems: false
+    itemCapacity: 20
+    hasLiquids: false
+    liquidCapacity: 5.0
+    hasPower: true
+
+
+/*
+  ================================================================================
+  Section: Env
+  ================================================================================
+*/
+
+
+    envRequired: terrestrial
+    envDisabled: [
+        space
+        underwater
+        scorching
+    ]
+
+
+/*
+  ================================================================================
+  Section: Visual
+  ================================================================================
+*/
+
+
+    squareSprite: false
+    drawer: {
+        type: DrawMulti
+        drawers: [
+
+
+            {
+                type: DrawRegion
+            }
+
+
+            {
+                type: DrawSideRegion
+            }
+
+
+            {
+                type: LCDrawOnRegion
+            }
+
+
+        ]
+    }
+    ambientSound: wind
+    ambientSoundVolume: 0.15
+
+
+/*
+  ================================================================================
+  Section: I/O
+  ================================================================================
+*/
+
+
+    craftTime: 60.0
+    consumes: {
+        power: 0.33333333
+    }
