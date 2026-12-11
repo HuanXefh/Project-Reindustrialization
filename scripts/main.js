@@ -6,8 +6,8 @@
 
 
     if(!checkVersion("projreind", [
-        "lovec", "101.5.26120701",
-        "loveclab", "101.5.26120701",
+        "lovec", "101.5.26121101",
+        "loveclab", "101.5.26121101",
         "fcell", "105",
     ])) {
         let mod1 = fetchMod("lovec");
@@ -169,6 +169,7 @@
             const data = {};
             //data["v103: Coal Black"] = [];
             data["v102: Hot Furnace"] = [
+                "projreind-dis0loot-item-fan",
                 "projreind-fac0sep-filter-press",
                 "projreind-fac0misc-material-hoist",
                 "projreind-fac0heat-evaporation-pot",

@@ -345,6 +345,16 @@
 
 
         new CLS_achievement(
+            "projreind", "basic-knowledge",
+            new TextureRegionDrawable(Core.atlas.find("loveclab-item0chem-sodium-hydroxide")),
+            BOX_trigger.itemProduce,
+            function(b, item, amt) {
+                if(checkItem(b, item, "loveclab-item0chem-sodium-hydroxide")) this.complete();
+            },
+        );
+
+
+        new CLS_achievement(
             "projreind", "prelude-to-war",
             new TextureRegionDrawable(Core.atlas.find("loveclab-item0misc-black-powder")),
             BOX_trigger.itemProduce,
@@ -355,6 +365,20 @@
 
 
         /* <------------------------------ special ------------------------------> */
+
+
+        new CLS_achievement(
+            "projreind", "pat-pat",
+            new TextureRegionDrawable(Core.atlas.find("projreind-dbct0tech-advanced-logistics")),
+            BOX_trigger.itemArmHeal,
+        );
+
+
+        new CLS_achievement(
+            "projreind", "it-spins",
+            new TextureRegionDrawable(Core.atlas.find("projreind-pow0tor-manual-crank")),
+            BOX_trigger.itemArmSpinCrank,
+        );
 
 
         new CLS_achievement(

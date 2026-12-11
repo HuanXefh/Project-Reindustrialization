@@ -85,6 +85,8 @@ const rc = {
             opt: [
                 "loveclab-item0ore-limestone",
                 60, 0.5, 1.0,
+                "loveclab-item0chem-calcium-carbonate",
+                45, 0.5, 1.0,
                 "loveclab-item0chem-lime",
                 30, 0.5, 1.5,
             ],
@@ -116,6 +118,8 @@ const rc = {
             opt: [
                 "loveclab-item0ore-limestone",
                 90, 0.5, 1.0,
+                "loveclab-item0chem-calcium-carbonate",
+                70, 0.5, 1.0,
                 "loveclab-item0chem-lime",
                 45, 0.5, 1.5,
             ],
@@ -183,6 +187,8 @@ const rc = {
             opt: [
                 "loveclab-item0ore-limestone",
                 90, 0.5, 1.0,
+                "loveclab-item0chem-calcium-carbonate",
+                70, 0.5, 1.0,
                 "loveclab-item0chem-lime",
                 45, 0.5, 1.5,
             ],

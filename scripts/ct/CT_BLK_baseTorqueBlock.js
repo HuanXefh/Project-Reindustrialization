@@ -42,3 +42,12 @@
             rpmDropRate: 0.001,
         }),
     );
+
+
+    const pow0tor_steelTransmissionRod = extendBlock(
+        BLK_B_transmissionRod, "pow0tor-steel-transmission-rod",
+        BLK_B_transmissionRod[0].build({
+            maxRodAmt: 15,
+            rpmDropRate: 0.00065,
+        }),
+    );
