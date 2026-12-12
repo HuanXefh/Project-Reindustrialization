@@ -21,7 +21,37 @@ const rc = {
     },
 
 
-    recipe: [],
+    recipe: [
+
+
+        "PURIFICATION: muddy water",
+        {
+            icon: "loveclab-liq0ore-muddy-water",
+            category: "purification",
+
+            ciBaseOverwrite: [
+                "loveclab-liq0ore-muddy-water",
+                0.2,
+            ],
+            auxBaseOverwrite: [],
+
+            bo: [
+                "loveclab-item0was-dust",
+                24, 0.5,
+                "loveclab-item0ore-bauxite",
+                8, 0.125,
+                "loveclab-item0ore-clay",
+                8, 0.125,
+            ],
+            coBaseOverwrite: [
+                "loveclab-liq0was-waste-slurry",
+                0.2,
+            ],
+
+        },
+
+
+    ],
 
 
 };

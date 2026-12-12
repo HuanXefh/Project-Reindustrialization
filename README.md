@@ -43,8 +43,8 @@ See the credits in game!
 
 <br>
 
-## About cheats:
+## About cheats
 
-Cheats like tech tree unlocker can break the mod. Do not enable them when playing ProjReind (**otherwise you have to clear your tech tree**).
+Cheats like tech tree unlocker can break the mod. Do not enable them when playing ProjReind (**otherwise you may have to clear your tech tree for intended gameplay**).
 
-LovecLib provides cheats that can be only used in sandbox mode, which can be incompatible with other cheat mods.
+LovecLib provides cheats that can be only used in sandbox mode, which can be incompatible with other cheat mods (known to affect time control).

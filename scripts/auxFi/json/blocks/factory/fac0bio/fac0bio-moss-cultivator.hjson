@@ -146,7 +146,7 @@
             loveclab-item0buil-coarse-aggregate/5
         ]
         liquids: [
-            loveclab-liq0ore-water/0.1
+            loveclab-liq0ore-muddy-water/0.05
             loveclab-gas0chem-carbon-dioxide/0.025
         ]
     }

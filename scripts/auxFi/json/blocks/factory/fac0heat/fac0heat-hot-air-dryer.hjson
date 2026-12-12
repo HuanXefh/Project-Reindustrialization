@@ -24,7 +24,7 @@
 
 
     research: {
-        parent: projreind-fac0furn-combustion-chamber
+        parent: projreind-fac0heat-primitive-heat-exchanger
         objectives: []
     }
     researchCostMultiplier: 0.25
