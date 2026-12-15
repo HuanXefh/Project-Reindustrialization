@@ -143,12 +143,6 @@
 
 
             {
-                type: DrawFade
-                suffix: "-fade"
-            }
-
-
-            {
                 type: DrawGlowRegion
                 color: "ff3838"
                 suffix: "-glow"

@@ -43,7 +43,7 @@
         BLK_B_itemArm, "dis0arm-heavy-item-arm",
         BLK_B_itemArm[0].build({
             moveTime: 36.0,
-            pickCooldown: 528.0,
+            pickCooldown: 303.0,
             moveStackAmt: 25,
             itemDrawOff: 9.5,
         }),

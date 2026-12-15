@@ -168,8 +168,8 @@
 
         ]
     }
-    ambientSound: se-amb-hum
-    ambientSoundVolume: 0.05
+    ambientSound: se-amb-turbine-wind
+    ambientSoundVolume: 0.1
 
 
 /*

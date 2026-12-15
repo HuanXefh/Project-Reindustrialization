@@ -355,6 +355,7 @@
                             "",
                             "Acknowledgement & Dedication:",
                             "    [green][Website][]",
+                            "    > [accent]Freesound[] - Raw sound effects.",
                             "    > [accent]Pixabay[] - Raw sound effects.",
                             "    [green][Video Game][]",
                             "    > [accent]Factorio[] - The factory must grow.",
