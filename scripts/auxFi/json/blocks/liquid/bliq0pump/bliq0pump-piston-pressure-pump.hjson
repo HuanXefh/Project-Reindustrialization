@@ -90,7 +90,7 @@
 
         ]
     }
-    ambientSound: se-amb-piston-pump
+    ambientSound: se-amb-hum-piston
     ambientSoundVolume: 0.2
 
 

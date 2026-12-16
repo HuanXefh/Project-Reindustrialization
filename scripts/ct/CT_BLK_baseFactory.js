@@ -84,6 +84,7 @@
             craftEff: GLB_eff.smogFurnace,
             updateEff: GLB_eff.crackFurnace,
             updateEffP: 0.01,
+            craftSe: "se-craft-gas",
         }),
     );
 
@@ -99,6 +100,7 @@
             craftEff: GLB_eff.smogFurnace,
             updateEff: GLB_eff.crackFurnace,
             updateEffP: 0.01,
+            craftSe: "se-craft-gas",
         }),
     );
 
@@ -115,6 +117,7 @@
             craftEff: GLB_eff.smogFurnace,
             updateEff: GLB_eff.crackFurnace,
             updateEffP: 0.01,
+            craftSe: "se-craft-gas",
         }),
     );
 
@@ -131,6 +134,7 @@
             craftEff: GLB_eff.smogFurnaceLarge,
             updateEff: GLB_eff.crackFurnaceLarge,
             updateEffP: 0.01,
+            craftSe: "se-craft-gas",
         }),
     );
 
@@ -146,6 +150,7 @@
             craftEff: GLB_eff.smogFurnace,
             updateEff: GLB_eff.crackFurnace,
             updateEffP: 0.01,
+            craftSe: "se-craft-gas",
         }),
     );
 
@@ -163,6 +168,7 @@
             craftEff: GLB_eff.smogFurnace,
             updateEff: GLB_eff.crackFurnace,
             updateEffP: 0.01,
+            craftSe: "se-craft-gas",
         }),
     );
 
@@ -177,6 +183,7 @@
             craftEff: GLB_eff.smogFurnace,
             updateEff: GLB_eff.crackFurnace,
             updateEffP: 0.01,
+            craftSe: "se-craft-gas",
         }),
     );
 
@@ -195,6 +202,7 @@
             craftEff: GLB_eff.smogFurnaceLarge,
             updateEff: GLB_eff.crackFurnaceLarge,
             updateEffP: 0.02,
+            craftSe: "se-craft-gas",
         }),
     );
 
