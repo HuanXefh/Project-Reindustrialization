@@ -8,6 +8,7 @@
     const BLK_B_cogwheel = require("lovec/temp/blk/BLK_cogwheel");
     const BLK_B_gearBox = require("lovec/temp/blk/BLK_gearBox");
     const BLK_B_transmissionRod = require("lovec/temp/blk/BLK_transmissionRod");
+    const BLK_B_transmissionRodJunction = require("lovec/temp/blk/BLK_transmissionRodJunction");
 
 
 /*
@@ -22,6 +23,11 @@
 
     const pow0tor_brassGearBox = extendBlock(
         BLK_B_gearBox, "pow0tor-brass-gear-box",
+    );
+
+
+    const pow0tor_largeBrassGearBox = extendBlock(
+        BLK_B_gearBox, "pow0tor-large-brass-gear-box",
     );
 
 
@@ -49,5 +55,13 @@
         BLK_B_transmissionRod[0].build({
             maxRodAmt: 15,
             rpmDropRate: 0.00065,
+        }),
+    );
+
+
+    const pow0tor_bronzeRodJunction = extendBlock(
+        BLK_B_transmissionRodJunction, "pow0tor-bronze-rod-junction",
+        BLK_B_transmissionRodJunction[0].build({
+            rodTarget: pow0tor_bronzeTransmissionRod,
         }),
     );
