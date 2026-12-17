@@ -1,7 +1,7 @@
 const rc = {
 
 
-    // craftTime: 10s
+    // craftTime: 5s
 
 
     base: {
