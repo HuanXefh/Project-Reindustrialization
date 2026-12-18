@@ -44,7 +44,7 @@
     armor: 24.0
     size: 3
     hasItems: true
-    itemCapacity: 80
+    itemCapacity: 160
     hasLiquids: true
     liquidCapacity: 40.0
     hasPower: true
