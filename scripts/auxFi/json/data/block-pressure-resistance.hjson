@@ -1,7 +1,9 @@
 /* <------------------------------ bliq0cond ------------------------------> */
 
-projreind-bliq0cond-cast-iron-liquid-pipe: 24.0
-projreind-bliq0cond-cast-iron-gas-pipe: 24.0
+projreind-bliq0cond-cast-iron-liquid-pipe: 20.0
+projreind-bliq0cond-cast-iron-gas-pipe: 20.0
+projreind-bliq0cond-steel-liquid-pipe: 30.0
+projreind-bliq0cond-steel-gas-pipe: 30.0
 
 /* <------------------------------ bliq0aux ------------------------------> */
 
