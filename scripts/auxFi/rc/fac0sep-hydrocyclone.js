@@ -37,10 +37,10 @@ const rc = {
 
             bo: [
                 "loveclab-item0was-dust",
-                24, 0.5,
-                "loveclab-item0ore-bauxite",
-                8, 0.125,
+                12, 0.5,
                 "loveclab-item0ore-clay",
+                8, 0.25,
+                "loveclab-item0ore-bauxite",
                 8, 0.125,
             ],
             coBaseOverwrite: [
