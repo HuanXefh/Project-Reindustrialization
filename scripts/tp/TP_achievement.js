@@ -376,7 +376,7 @@
 
         new CLS_achievement(
             "projreind", "it-spins",
-            new TextureRegionDrawable(Core.atlas.find("projreind-pow0tor-manual-crank")),
+            new TextureRegionDrawable(Core.atlas.find("projreind-pow0tor-manual-crank-full")),
             BOX_trigger.itemArmSpinCrank,
         );
 
